@@ -1,4 +1,4 @@
-
+blue lock rivals secret Scripts is the best blue lock rivals Script, featuring custom skins and auto-farm. Safe and powerful for all your needs.
 
 
 
